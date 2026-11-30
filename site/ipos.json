@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30 02:27",
- "count": 24,
+ "updated_at": "2026-11-30 12:04",
+ "count": 23,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -185,71 +185,6 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261019",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000368"
-    }
-   ]
-  },
-  {
-   "rcept_no": "20261117000109",
-   "corp_code": "01705573",
-   "corp_name": "유캐스트",
-   "rcept_dt": "20261117",
-   "report_nm": "[발행조건확정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000109",
-   "price_band": [
-    19000,
-    23000
-   ],
-   "final_price": 19000,
-   "shares": 800000,
-   "par_value": 500,
-   "method": "일반공모",
-   "sub_start": "2026-11-18",
-   "sub_end": "2026-11-19",
-   "pay_date": "2026-11-23",
-   "underwriters": [
-    {
-     "role": "대표주관회사",
-     "name": "유진투자증권",
-     "qty": 760000
-    },
-    {
-     "role": "인수회사",
-     "name": "신영증권",
-     "qty": 40000
-    }
-   ],
-   "retail": [
-    {
-     "name": "유진투자증권",
-     "alloc": "160,000주 ~ 200,000주",
-     "limit": "16,000주 ~ 20,000주",
-     "margin": "50%"
-    },
-    {
-     "name": "신영증권",
-     "alloc": null,
-     "limit": null,
-     "margin": null
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20260909000378",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20260909",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260909000378"
-    },
-    {
-     "rcept_no": "20261021000443",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261021",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021000443"
     }
    ]
   },
