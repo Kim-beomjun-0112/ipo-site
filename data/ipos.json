@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30 12:04",
+ "updated_at": "2026-12-01 07:01",
  "count": 23,
  "items": [
   {
@@ -481,18 +481,18 @@
    ]
   },
   {
-   "rcept_no": "20261118000343",
+   "rcept_no": "20261130001191",
    "corp_code": "01795859",
    "corp_name": "엔키화이트햇",
-   "rcept_dt": "20261118",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261130",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191",
    "price_band": [
     13000,
     16500
    ],
-   "final_price": null,
+   "final_price": 16500,
    "shares": 1700000,
    "par_value": 100,
    "method": "일반공모",
@@ -511,10 +511,7 @@
      "name": "신영증권",
      "alloc": "425,000주 ~ 510,000주",
      "limit": "주1)",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "5,000원",
-     "fee_free": true
+     "margin": "50%"
     }
    ],
    "demand_rate": null,
@@ -540,22 +537,28 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261103",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000358"
+    },
+    {
+     "rcept_no": "20261118000343",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261118",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343"
     }
    ]
   },
   {
-   "rcept_no": "20261106000449",
+   "rcept_no": "20261130001296",
    "corp_code": "02040710",
    "corp_name": "우리투자제1호기업인수목적",
-   "rcept_dt": "20261106",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261130",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000449",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001296",
    "price_band": null,
-   "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "final_price": 2000,
+   "shares": 6500000,
+   "par_value": 100,
+   "method": "일반공모",
    "sub_start": "2026-12-02",
    "sub_end": "2026-12-03",
    "pay_date": "2026-12-07",
@@ -590,6 +593,12 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261026",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000285"
+    },
+    {
+     "rcept_no": "20261106000449",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261106",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000449"
     }
    ]
   },
