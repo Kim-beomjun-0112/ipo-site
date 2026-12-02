@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02 15:36",
- "count": 23,
+ "updated_at": "2026-12-03 02:13",
+ "count": 24,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -1036,13 +1036,13 @@
    ]
   },
   {
-   "rcept_no": "20261117000221",
+   "rcept_no": "20261202000342",
    "corp_code": "00566418",
    "corp_name": "엠디에스코리아",
-   "rcept_dt": "20261117",
-   "report_nm": "증권신고서(지분증권)",
+   "rcept_dt": "20261202",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000221",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000342",
    "price_band": [
     9500,
     11500
@@ -1076,24 +1076,32 @@
    "is_spac": false,
    "is_rights": false,
    "market": "코스닥",
-   "missing": []
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261117000221",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261117",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000221"
+    }
+   ]
   },
   {
-   "rcept_no": "20261112000748",
+   "rcept_no": "20261202000378",
    "corp_code": "01912128",
    "corp_name": "태석광학",
-   "rcept_dt": "20261112",
-   "report_nm": "증권신고서(지분증권)",
+   "rcept_dt": "20261202",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000378",
    "price_band": [
     17500,
     20200
    ],
    "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "shares": 2478000,
+   "par_value": 500,
+   "method": "일반공모",
    "sub_start": "2026-12-14",
    "sub_end": "2026-12-15",
    "pay_date": "2026-12-17",
@@ -1133,7 +1141,15 @@
    "is_spac": false,
    "is_rights": false,
    "market": "코스닥",
-   "missing": []
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261112000748",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261112",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748"
+    }
+   ]
   },
   {
    "rcept_no": "20261117000140",
@@ -1296,6 +1312,54 @@
    "is_rights": false,
    "market": "코스닥",
    "missing": []
+  },
+  {
+   "rcept_no": "20261202000422",
+   "corp_code": "02057525",
+   "corp_name": "비엔케이제4호기업인수목적",
+   "rcept_dt": "20261202",
+   "report_nm": "증권신고서(지분증권)",
+   "stock_code": "",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000422",
+   "price_band": null,
+   "final_price": null,
+   "shares": null,
+   "par_value": null,
+   "method": null,
+   "sub_start": "2027-01-11",
+   "sub_end": "2027-01-12",
+   "pay_date": "2027-01-14",
+   "underwriters": [
+    {
+     "role": "대표",
+     "name": "BNK투자증권",
+     "qty": 7500000
+    }
+   ],
+   "retail": [
+    {
+     "name": "비엔케이투자증권",
+     "alloc": "1,875,000주~2,250,000주",
+     "limit": "185,000주~ 225,000주",
+     "margin": "100%",
+     "fee_online": "1,000원",
+     "fee_offline": "3,000원",
+     "fee_free": true
+    },
+    {
+     "name": "BNK투자증권",
+     "alloc": null,
+     "limit": null,
+     "margin": null
+    }
+   ],
+   "demand_rate": null,
+   "is_spac": true,
+   "is_rights": false,
+   "market": "코스닥",
+   "missing": [
+    "price_band"
+   ]
   },
   {
    "rcept_no": "20261012000149",
