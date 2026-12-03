@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03 02:13",
- "count": 24,
+ "updated_at": "2026-12-03 20:01",
+ "count": 23,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -253,59 +253,6 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261027",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000312"
-    }
-   ]
-  },
-  {
-   "rcept_no": "20261123000371",
-   "corp_code": "02041694",
-   "corp_name": "신영해피투모로우제12호기업인수목적",
-   "rcept_dt": "20261123",
-   "report_nm": "[발행조건확정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000371",
-   "price_band": null,
-   "final_price": 2000,
-   "shares": 6250000,
-   "par_value": 100,
-   "method": "일반공모",
-   "sub_start": "2026-11-24",
-   "sub_end": "2026-11-25",
-   "pay_date": "2026-11-27",
-   "underwriters": [
-    {
-     "role": "대표",
-     "name": "신영증권",
-     "qty": 6250000
-    }
-   ],
-   "retail": [
-    {
-     "name": "신영증권",
-     "alloc": "1,562,500주 ~ 1,875,000주",
-     "limit": "주1)",
-     "margin": "100%"
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": true,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [
-    "price_band"
-   ],
-   "history": [
-    {
-     "rcept_no": "20261028000471",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261028",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000471"
-    },
-    {
-     "rcept_no": "20261111000235",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261111",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000235"
     }
    ]
   },
@@ -1036,13 +983,13 @@
    ]
   },
   {
-   "rcept_no": "20261202000342",
+   "rcept_no": "20261203000078",
    "corp_code": "00566418",
    "corp_name": "엠디에스코리아",
-   "rcept_dt": "20261202",
+   "rcept_dt": "20261203",
    "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000342",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078",
    "price_band": [
     9500,
     11500
@@ -1083,6 +1030,12 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261117",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000221"
+    },
+    {
+     "rcept_no": "20261202000342",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261202",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000342"
     }
    ]
   },
