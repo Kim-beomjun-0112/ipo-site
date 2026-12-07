@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 11:57",
+ "updated_at": "2026-12-08 07:34",
  "count": 23,
  "items": [
   {
@@ -1148,21 +1148,21 @@
    "missing": []
   },
   {
-   "rcept_no": "20261124000540",
+   "rcept_no": "20261207000209",
    "corp_code": "01182790",
    "corp_name": "범한메카텍",
-   "rcept_dt": "20261124",
-   "report_nm": "증권신고서(지분증권)",
+   "rcept_dt": "20261207",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000540",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000209",
    "price_band": [
     22800,
     28000
    ],
    "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "shares": 8700000,
+   "par_value": 1000,
+   "method": "일반공모",
    "sub_start": "2026-12-17",
    "sub_end": "2026-12-18",
    "pay_date": "2026-12-22",
@@ -1210,16 +1210,24 @@
    "is_spac": false,
    "is_rights": false,
    "market": "코스닥",
-   "missing": []
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261124000540",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261124",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000540"
+    }
+   ]
   },
   {
-   "rcept_no": "20261120000538",
+   "rcept_no": "20261207000174",
    "corp_code": "01013612",
    "corp_name": "피지티",
-   "rcept_dt": "20261120",
-   "report_nm": "증권신고서(지분증권)",
+   "rcept_dt": "20261207",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174",
    "price_band": [
     18000,
     20000
@@ -1264,7 +1272,15 @@
    "is_spac": false,
    "is_rights": false,
    "market": "코스닥",
-   "missing": []
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261120000538",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261120",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538"
+    }
+   ]
   },
   {
    "rcept_no": "20261202000422",
