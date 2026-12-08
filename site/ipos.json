@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 07:34",
+ "updated_at": "2026-12-08 16:22",
  "count": 23,
  "items": [
   {
@@ -738,21 +738,21 @@
    ]
   },
   {
-   "rcept_no": "20261118000136",
+   "rcept_no": "20261208000137",
    "corp_code": "01860700",
    "corp_name": "인터엑스",
-   "rcept_dt": "20261118",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261208",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000136",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000137",
    "price_band": [
     10000,
     13000
    ],
-   "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "final_price": 8000,
+   "shares": 3000000,
+   "par_value": 500,
+   "method": "일반공모",
    "sub_start": "2026-12-09",
    "sub_end": "2026-12-10",
    "pay_date": "2026-12-14",
@@ -802,6 +802,12 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261111",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000319"
+    },
+    {
+     "rcept_no": "20261118000136",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261118",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000136"
     }
    ]
   },
@@ -1105,21 +1111,21 @@
    ]
   },
   {
-   "rcept_no": "20261117000140",
+   "rcept_no": "20261208000242",
    "corp_code": "01044092",
    "corp_name": "이나인페이",
-   "rcept_dt": "20261117",
-   "report_nm": "증권신고서(지분증권)",
+   "rcept_dt": "20261208",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242",
    "price_band": [
     7500,
     10500
    ],
    "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "shares": 6400000,
+   "par_value": 500,
+   "method": "일반공모",
    "sub_start": "2026-12-16",
    "sub_end": "2026-12-17",
    "pay_date": "2026-12-21",
@@ -1145,7 +1151,15 @@
    "is_spac": false,
    "is_rights": false,
    "market": "코스닥",
-   "missing": []
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261117000140",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261117",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140"
+    }
+   ]
   },
   {
    "rcept_no": "20261207000209",
