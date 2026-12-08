@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08 16:22",
+ "updated_at": "2026-12-09 06:11",
  "count": 23,
  "items": [
   {
@@ -663,18 +663,18 @@
    ]
   },
   {
-   "rcept_no": "20261125000586",
+   "rcept_no": "20261208000291",
    "corp_code": "01706509",
    "corp_name": "다비오",
-   "rcept_dt": "20261125",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261208",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000291",
    "price_band": [
     12300,
     16600
    ],
-   "final_price": null,
+   "final_price": 10000,
    "shares": 1000000,
    "par_value": 100,
    "method": "일반공모",
@@ -693,10 +693,7 @@
      "name": "대신증권",
      "alloc": "250,000주 ~ 300,000주",
      "limit": "24,000주 ~ 30,000주",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "3,000원",
-     "fee_free": true
+     "margin": "50%"
     }
    ],
    "demand_rate": null,
@@ -734,6 +731,12 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261124",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000306"
+    },
+    {
+     "rcept_no": "20261125000586",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261125",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586"
     }
    ]
   },
