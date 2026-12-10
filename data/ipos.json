@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 08:54",
+ "updated_at": "2026-12-10 19:06",
  "count": 23,
  "items": [
   {
@@ -878,18 +878,18 @@
    ]
   },
   {
-   "rcept_no": "20261201000242",
+   "rcept_no": "20261210000521",
    "corp_code": "01135039",
    "corp_name": "데스틴파워",
-   "rcept_dt": "20261201",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261210",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000521",
    "price_band": [
     8000,
     11000
    ],
-   "final_price": null,
+   "final_price": 6000,
    "shares": 2200000,
    "par_value": 500,
    "method": "일반공모",
@@ -908,10 +908,7 @@
      "name": "한국투자증권",
      "alloc": "550,000주 ~ 660,000주",
      "limit": "18,000주 ~ 22,000주",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "5,000원",
-     "fee_free": true
+     "margin": "50%"
     }
    ],
    "demand_rate": null,
@@ -931,6 +928,12 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261116",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002218"
+    },
+    {
+     "rcept_no": "20261201000242",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261201",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242"
     }
    ]
   },
