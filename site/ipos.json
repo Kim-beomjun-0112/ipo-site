@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11 11:22",
+ "updated_at": "2026-12-11 20:20",
  "count": 22,
  "items": [
   {
@@ -257,21 +257,21 @@
    ]
   },
   {
-   "rcept_no": "20261113001531",
+   "rcept_no": "20261211000401",
    "corp_code": "01950720",
    "corp_name": "제논",
-   "rcept_dt": "20261113",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261211",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401",
    "price_band": [
     9700,
     12200
    ],
-   "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "final_price": 8000,
+   "shares": 2200000,
+   "par_value": 500,
+   "method": "일반공모",
    "sub_start": "2026-11-24",
    "sub_end": "2026-11-25",
    "pay_date": "2026-11-27",
@@ -287,10 +287,7 @@
      "name": "삼성증권",
      "alloc": "550,000주 ~ 660,000주",
      "limit": "주1)",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "5,000원",
-     "fee_free": true
+     "margin": "50%"
     }
    ],
    "demand_rate": null,
@@ -316,6 +313,12 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261026",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000001"
+    },
+    {
+     "rcept_no": "20261113001531",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261113",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531"
     }
    ]
   },
@@ -929,21 +932,21 @@
    ]
   },
   {
-   "rcept_no": "20261203000078",
+   "rcept_no": "20261211000512",
    "corp_code": "00566418",
    "corp_name": "엠디에스코리아",
-   "rcept_dt": "20261203",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "rcept_dt": "20261211",
+   "report_nm": "[발행조건확정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000512",
    "price_band": [
     9500,
     11500
    ],
-   "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "final_price": 11500,
+   "shares": 2250000,
+   "par_value": 500,
+   "method": "일반공모",
    "sub_start": "2026-12-14",
    "sub_end": "2026-12-15",
    "pay_date": "2026-12-17",
@@ -959,10 +962,7 @@
      "name": "미래에셋증권",
      "alloc": "562,500주~ 675,000주",
      "limit": "주1)",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "5,000원",
-     "fee_free": true
+     "margin": "50%"
     }
    ],
    "demand_rate": null,
@@ -982,6 +982,12 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261202",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000342"
+    },
+    {
+     "rcept_no": "20261203000078",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261203",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078"
     }
    ]
   },
