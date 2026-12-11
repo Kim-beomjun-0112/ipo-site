@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10 19:06",
- "count": 23,
+ "updated_at": "2026-12-11 11:22",
+ "count": 22,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -424,72 +424,6 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261020",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261020000375"
-    }
-   ]
-  },
-  {
-   "rcept_no": "20261130001191",
-   "corp_code": "01795859",
-   "corp_name": "엔키화이트햇",
-   "rcept_dt": "20261130",
-   "report_nm": "[발행조건확정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191",
-   "price_band": [
-    13000,
-    16500
-   ],
-   "final_price": 16500,
-   "shares": 1700000,
-   "par_value": 100,
-   "method": "일반공모",
-   "sub_start": "2026-12-01",
-   "sub_end": "2026-12-02",
-   "pay_date": "2026-12-04",
-   "underwriters": [
-    {
-     "role": "대표주관회사",
-     "name": "신영증권",
-     "qty": 1700000
-    }
-   ],
-   "retail": [
-    {
-     "name": "신영증권",
-     "alloc": "425,000주 ~ 510,000주",
-     "limit": "주1)",
-     "margin": "50%"
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20261008000660",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261008",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000660"
-    },
-    {
-     "rcept_no": "20261027000363",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261027",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000363"
-    },
-    {
-     "rcept_no": "20261103000358",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261103",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000358"
-    },
-    {
-     "rcept_no": "20261118000343",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261118",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343"
     }
    ]
   },
