@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15 15:12",
+ "updated_at": "2026-12-16 00:53",
  "count": 21,
  "items": [
   {
@@ -50,68 +50,6 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261016",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000412"
-    }
-   ]
-  },
-  {
-   "rcept_no": "20261104000145",
-   "corp_code": "01403198",
-   "corp_name": "제이앤티지",
-   "rcept_dt": "20261104",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104000145",
-   "price_band": [
-    26400,
-    31900
-   ],
-   "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
-   "sub_start": "2026-11-12",
-   "sub_end": "2026-11-13",
-   "pay_date": "2026-11-17",
-   "underwriters": [
-    {
-     "role": "대표주관회사",
-     "name": "대신증권",
-     "qty": 3225000
-    },
-    {
-     "role": "공동주관회사",
-     "name": "NH투자증권",
-     "qty": 1075000
-    }
-   ],
-   "retail": [
-    {
-     "name": "대신증권",
-     "alloc": "806,250 주 ~ 967,500 주",
-     "limit": "주1)",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "3,000원",
-     "fee_free": true
-    },
-    {
-     "name": "NH투자증권",
-     "alloc": null,
-     "limit": null,
-     "margin": null
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20261016000426",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261016",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000426"
     }
    ]
   },
@@ -930,71 +868,6 @@
    ]
   },
   {
-   "rcept_no": "20261202000378",
-   "corp_code": "01912128",
-   "corp_name": "태석광학",
-   "rcept_dt": "20261202",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000378",
-   "price_band": [
-    17500,
-    20200
-   ],
-   "final_price": null,
-   "shares": 2478000,
-   "par_value": 500,
-   "method": "일반공모",
-   "sub_start": "2026-12-14",
-   "sub_end": "2026-12-15",
-   "pay_date": "2026-12-17",
-   "underwriters": [
-    {
-     "role": "공동대표주관회사",
-     "name": "신한투자증권",
-     "qty": 1734600
-    },
-    {
-     "role": "공동대표주관회사",
-     "name": "대신증권",
-     "qty": 743400
-    }
-   ],
-   "retail": [
-    {
-     "name": "신한투자증권",
-     "alloc": "433,650주 ~ 520,380주",
-     "limit": "주1)",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "5,000원",
-     "fee_free": true
-    },
-    {
-     "name": "대신증권",
-     "alloc": "185,850주 ~ 223,020주",
-     "limit": "주2)",
-     "margin": "50%",
-     "fee_online": "2,000원",
-     "fee_offline": "3,000원",
-     "fee_free": true
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20261112000748",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261112",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748"
-    }
-   ]
-  },
-  {
    "rcept_no": "20261208000242",
    "corp_code": "01044092",
    "corp_name": "이나인페이",
@@ -1226,6 +1099,145 @@
    "market": "코스닥",
    "missing": [
     "price_band"
+   ]
+  },
+  {
+   "rcept_no": "20261215000498",
+   "corp_code": "01403198",
+   "corp_name": "제이앤티지",
+   "rcept_dt": "20261215",
+   "report_nm": "[첨부추가]증권신고서(지분증권)",
+   "stock_code": "",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000498",
+   "price_band": [
+    21000,
+    26000
+   ],
+   "final_price": null,
+   "shares": null,
+   "par_value": null,
+   "method": null,
+   "sub_start": "2027-01-13",
+   "sub_end": "2027-01-14",
+   "pay_date": "2027-01-18",
+   "underwriters": [
+    {
+     "role": "대표주관회사",
+     "name": "대신증권",
+     "qty": 2895000
+    },
+    {
+     "role": "공동주관회사",
+     "name": "NH투자증권",
+     "qty": 965000
+    }
+   ],
+   "retail": [
+    {
+     "name": "대신증권",
+     "alloc": "723,750 주 ~ 868,500 주",
+     "limit": "주1)",
+     "margin": "50%",
+     "fee_online": "2,000원",
+     "fee_offline": "3,000원",
+     "fee_free": true
+    },
+    {
+     "name": "NH투자증권",
+     "alloc": null,
+     "limit": null,
+     "margin": null
+    }
+   ],
+   "demand_rate": null,
+   "is_spac": false,
+   "is_rights": false,
+   "market": "코스닥",
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261016000426",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261016",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261016000426"
+    },
+    {
+     "rcept_no": "20261104000145",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261104",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104000145"
+    }
+   ]
+  },
+  {
+   "rcept_no": "20261215000287",
+   "corp_code": "01912128",
+   "corp_name": "태석광학",
+   "rcept_dt": "20261215",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "stock_code": "",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000287",
+   "price_band": [
+    17500,
+    20200
+   ],
+   "final_price": null,
+   "shares": 2478000,
+   "par_value": 500,
+   "method": "일반공모",
+   "sub_start": "2027-01-18",
+   "sub_end": "2027-01-19",
+   "pay_date": "2027-01-21",
+   "underwriters": [
+    {
+     "role": "공동대표주관회사",
+     "name": "신한투자증권",
+     "qty": 1734600
+    },
+    {
+     "role": "공동대표주관회사",
+     "name": "대신증권",
+     "qty": 743400
+    }
+   ],
+   "retail": [
+    {
+     "name": "신한투자증권",
+     "alloc": "433,650주 ~ 520,380주",
+     "limit": "주1)",
+     "margin": "50%",
+     "fee_online": "2,000원",
+     "fee_offline": "5,000원",
+     "fee_free": true
+    },
+    {
+     "name": "대신증권",
+     "alloc": "185,850주 ~ 223,020주",
+     "limit": "주2)",
+     "margin": "50%",
+     "fee_online": "2,000원",
+     "fee_offline": "3,000원",
+     "fee_free": true
+    }
+   ],
+   "demand_rate": null,
+   "is_spac": false,
+   "is_rights": false,
+   "market": "코스닥",
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261112000748",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261112",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748"
+    },
+    {
+     "rcept_no": "20261202000378",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261202",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000378"
+    }
    ]
   },
   {
