@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16 13:09",
+ "updated_at": "2026-12-16 18:43",
  "count": 21,
  "items": [
   {
@@ -628,69 +628,6 @@
    ]
   },
   {
-   "rcept_no": "20261127001324",
-   "corp_code": "01077540",
-   "corp_name": "씨아이에스케미칼",
-   "rcept_dt": "20261127",
-   "report_nm": "[기재정정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001324",
-   "price_band": [
-    5400,
-    6800
-   ],
-   "final_price": null,
-   "shares": 4000000,
-   "par_value": 500,
-   "method": "일반공모",
-   "sub_start": "2026-12-10",
-   "sub_end": "2026-12-11",
-   "pay_date": "2026-12-15",
-   "underwriters": [
-    {
-     "role": "대표주관회사",
-     "name": "KB증권",
-     "qty": 4000000
-    }
-   ],
-   "retail": [
-    {
-     "name": "KB증권",
-     "alloc": "1,000,000주 ~ 1,200,000주",
-     "limit": "주)",
-     "margin": "50%",
-     "fee_online": "1,500원",
-     "fee_offline": "4,000원",
-     "fee_free": true
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20261019000343",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261019",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000343"
-    },
-    {
-     "rcept_no": "20261105000234",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261105",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000234"
-    },
-    {
-     "rcept_no": "20261111000341",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261111",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000341"
-    }
-   ]
-  },
-  {
    "rcept_no": "20261210000521",
    "corp_code": "01135039",
    "corp_name": "데스틴파워",
@@ -992,21 +929,21 @@
    ]
   },
   {
-   "rcept_no": "20261207000174",
+   "rcept_no": "20261216000283",
    "corp_code": "01013612",
    "corp_name": "피지티",
-   "rcept_dt": "20261207",
+   "rcept_dt": "20261216",
    "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000283",
    "price_band": [
     18000,
     20000
    ],
    "final_price": null,
-   "shares": null,
-   "par_value": null,
-   "method": null,
+   "shares": 1400000,
+   "par_value": 500,
+   "method": "일반공모",
    "sub_start": "2026-12-17",
    "sub_end": "2026-12-18",
    "pay_date": "2026-12-22",
@@ -1050,6 +987,12 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261120",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538"
+    },
+    {
+     "rcept_no": "20261207000174",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261207",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174"
     }
    ]
   },
@@ -1237,6 +1180,81 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261202",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000378"
+    }
+   ]
+  },
+  {
+   "rcept_no": "20261216000154",
+   "corp_code": "01077540",
+   "corp_name": "씨아이에스케미칼",
+   "rcept_dt": "20261216",
+   "report_nm": "[기재정정]증권신고서(지분증권)",
+   "stock_code": "",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000154",
+   "price_band": [
+    5000,
+    6000
+   ],
+   "final_price": null,
+   "shares": 4000000,
+   "par_value": 500,
+   "method": "일반공모",
+   "sub_start": "2027-01-21",
+   "sub_end": "2027-01-22",
+   "pay_date": "2027-01-26",
+   "underwriters": [
+    {
+     "role": "대표",
+     "name": "케이비증권",
+     "qty": 4000000
+    }
+   ],
+   "retail": [
+    {
+     "name": "KB증권",
+     "alloc": "1,000,000주 ~ 1,200,000주",
+     "limit": "주)",
+     "margin": "50%",
+     "fee_online": "1,500원",
+     "fee_offline": "4,000원",
+     "fee_free": true
+    },
+    {
+     "name": "케이비증권",
+     "alloc": null,
+     "limit": null,
+     "margin": null
+    }
+   ],
+   "demand_rate": null,
+   "is_spac": false,
+   "is_rights": false,
+   "market": "코스닥",
+   "missing": [],
+   "history": [
+    {
+     "rcept_no": "20261019000343",
+     "report_nm": "증권신고서(지분증권)",
+     "rcept_dt": "20261019",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000343"
+    },
+    {
+     "rcept_no": "20261105000234",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261105",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000234"
+    },
+    {
+     "rcept_no": "20261111000341",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261111",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000341"
+    },
+    {
+     "rcept_no": "20261127001324",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261127",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001324"
     }
    ]
   },
