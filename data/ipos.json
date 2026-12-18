@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18 00:39",
- "count": 21,
+ "updated_at": "2026-12-18 10:09",
+ "count": 20,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -478,78 +478,6 @@
      "report_nm": "증권신고서(지분증권)",
      "rcept_dt": "20261110",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000330"
-    }
-   ]
-  },
-  {
-   "rcept_no": "20261208000291",
-   "corp_code": "01706509",
-   "corp_name": "다비오",
-   "rcept_dt": "20261208",
-   "report_nm": "[발행조건확정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000291",
-   "price_band": [
-    12300,
-    16600
-   ],
-   "final_price": 10000,
-   "shares": 1000000,
-   "par_value": 100,
-   "method": "일반공모",
-   "sub_start": "2026-12-09",
-   "sub_end": "2026-12-10",
-   "pay_date": "2026-12-14",
-   "underwriters": [
-    {
-     "role": "대표주관회사",
-     "name": "대신증권",
-     "qty": 1000000
-    }
-   ],
-   "retail": [
-    {
-     "name": "대신증권",
-     "alloc": "250,000주 ~ 300,000주",
-     "limit": "24,000주 ~ 30,000주",
-     "margin": "50%"
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20261008000705",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261008",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000705"
-    },
-    {
-     "rcept_no": "20261030000682",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261030",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000682"
-    },
-    {
-     "rcept_no": "20261111000426",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261111",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000426"
-    },
-    {
-     "rcept_no": "20261124000306",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261124",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000306"
-    },
-    {
-     "rcept_no": "20261125000586",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261125",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586"
     }
    ]
   },
