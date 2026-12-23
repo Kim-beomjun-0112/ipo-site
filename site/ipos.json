@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23 10:55",
- "count": 18,
+ "updated_at": "2026-12-24 01:21",
+ "count": 19,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -922,6 +922,49 @@
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000242"
     }
    ]
+  },
+  {
+   "rcept_no": "20261223000712",
+   "corp_code": "01076240",
+   "corp_name": "비앤비코리아",
+   "rcept_dt": "20261223",
+   "report_nm": "증권신고서(지분증권)",
+   "stock_code": "",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000712",
+   "price_band": [
+    60000,
+    70000
+   ],
+   "final_price": null,
+   "shares": null,
+   "par_value": null,
+   "method": null,
+   "sub_start": "2027-01-21",
+   "sub_end": "2027-01-22",
+   "pay_date": "2027-01-26",
+   "underwriters": [
+    {
+     "role": "대표",
+     "name": "미래에셋증권",
+     "qty": 2053000
+    }
+   ],
+   "retail": [
+    {
+     "name": "미래에셋증권",
+     "alloc": "513,250주~ 615,900주",
+     "limit": "주1)",
+     "margin": "50%",
+     "fee_online": "2,000원",
+     "fee_offline": "5,000원",
+     "fee_free": true
+    }
+   ],
+   "demand_rate": null,
+   "is_spac": false,
+   "is_rights": false,
+   "market": "코스닥",
+   "missing": []
   },
   {
    "rcept_no": "20261216000154",
