@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24 01:21",
- "count": 19,
+ "updated_at": "2026-12-24 11:09",
+ "count": 18,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -191,72 +191,6 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261027",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000312"
-    }
-   ]
-  },
-  {
-   "rcept_no": "20261211000401",
-   "corp_code": "01950720",
-   "corp_name": "제논",
-   "rcept_dt": "20261211",
-   "report_nm": "[발행조건확정]증권신고서(지분증권)",
-   "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401",
-   "price_band": [
-    9700,
-    12200
-   ],
-   "final_price": 8000,
-   "shares": 2200000,
-   "par_value": 500,
-   "method": "일반공모",
-   "sub_start": "2026-11-24",
-   "sub_end": "2026-11-25",
-   "pay_date": "2026-11-27",
-   "underwriters": [
-    {
-     "role": "대표주관회사",
-     "name": "삼성증권",
-     "qty": 2200000
-    }
-   ],
-   "retail": [
-    {
-     "name": "삼성증권",
-     "alloc": "550,000주 ~ 660,000주",
-     "limit": "주1)",
-     "margin": "50%"
-    }
-   ],
-   "demand_rate": null,
-   "is_spac": false,
-   "is_rights": false,
-   "market": "코스닥",
-   "missing": [],
-   "history": [
-    {
-     "rcept_no": "20261007000505",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261007",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000505"
-    },
-    {
-     "rcept_no": "20261023000486",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261023",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023000486"
-    },
-    {
-     "rcept_no": "20261026000001",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261026",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000001"
-    },
-    {
-     "rcept_no": "20261113001531",
-     "report_nm": "[기재정정]증권신고서(지분증권)",
-     "rcept_dt": "20261113",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531"
     }
    ]
   },
