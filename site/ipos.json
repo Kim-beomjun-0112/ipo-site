@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28 10:53",
+ "updated_at": "2026-12-29 04:50",
  "count": 18,
  "items": [
   {
@@ -903,13 +903,13 @@
    ]
   },
   {
-   "rcept_no": "20261224000178",
+   "rcept_no": "20261228000244",
    "corp_code": "01182790",
    "corp_name": "범한메카텍",
-   "rcept_dt": "20261224",
+   "rcept_dt": "20261228",
    "report_nm": "[기재정정]증권신고서(지분증권)",
    "stock_code": "",
-   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000178",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000244",
    "price_band": [
     22800,
     28000
@@ -978,6 +978,12 @@
      "report_nm": "[기재정정]증권신고서(지분증권)",
      "rcept_dt": "20261207",
      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000209"
+    },
+    {
+     "rcept_no": "20261224000178",
+     "report_nm": "[기재정정]증권신고서(지분증권)",
+     "rcept_dt": "20261224",
+     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000178"
     }
    ]
   },
