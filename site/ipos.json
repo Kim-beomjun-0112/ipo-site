@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30 01:58",
+ "updated_at": "2026-12-30 11:22",
  "count": 18,
  "items": [
   {
@@ -237,12 +237,6 @@
    "market": "코스닥",
    "missing": [],
    "history": [
-    {
-     "rcept_no": "20261002000390",
-     "report_nm": "증권신고서(지분증권)",
-     "rcept_dt": "20261002",
-     "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002000390"
-    },
     {
      "rcept_no": "20261027000105",
      "report_nm": "[기재정정]증권신고서(지분증권)",
