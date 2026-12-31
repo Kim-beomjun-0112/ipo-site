@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31 11:05",
- "count": 18,
+ "updated_at": "2027-01-01 01:59",
+ "count": 19,
  "items": [
   {
    "rcept_no": "20261103000363",
@@ -1032,6 +1032,37 @@
    "report_nm": "증권신고서(지분증권)",
    "stock_code": "",
    "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261012000149",
+   "price_band": null,
+   "final_price": null,
+   "shares": null,
+   "par_value": null,
+   "method": null,
+   "sub_start": null,
+   "sub_end": null,
+   "pay_date": null,
+   "underwriters": [],
+   "retail": [],
+   "demand_rate": null,
+   "is_spac": false,
+   "is_rights": false,
+   "market": "코스피",
+   "missing": [
+    "price_band",
+    "sub_start",
+    "sub_end",
+    "pay_date",
+    "underwriters",
+    "retail_limit"
+   ]
+  },
+  {
+   "rcept_no": "20261231000549",
+   "corp_code": "01557028",
+   "corp_name": "디알엑스",
+   "rcept_dt": "20261231",
+   "report_nm": "증권신고서(지분증권)",
+   "stock_code": "",
+   "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000549",
    "price_band": null,
    "final_price": null,
    "shares": null,
